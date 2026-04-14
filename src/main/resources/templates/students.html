@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Список студентов</title>
+</head>
+<body>
+<h1>Список студентов</h1>
+<ul>
+    <!-- Thymeleaf выражение для отображения данных -->
+    <li th:each="student : ${students}" th:text="${student}"></li>
+</ul>
+</body>
+</html>
